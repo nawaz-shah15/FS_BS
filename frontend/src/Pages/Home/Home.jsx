@@ -7,17 +7,19 @@ import WhoAreWe from '../../components/WhoAreWe'
 import Team from '../../components/Team'
 import Reservation from '../../components/Reservation'
 import Footer from '../../components/Footer'
+import CustomerList from '../../components/CustomerLIst'
 
 const Home = () => {
   return (
     <>
-      <HeroSection/>
+      {/* <HeroSection/>
       <About/>
       <Qualities/>
       <Menu/>
       <WhoAreWe/>
-      <Team/>
+      <Team/> */}
       <Reservation/>
+      <CustomerList />
       <Footer/>
     </>
   )

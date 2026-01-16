@@ -1112,3 +1112,10 @@ footer .container .banner .right {
   }
 }
 /**********************************************************************************************************************/
+.my-btn {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 16px;
+  cursor: pointer;
+}

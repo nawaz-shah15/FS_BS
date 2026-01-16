@@ -18,13 +18,13 @@ const Reservation = () => {
     e.preventDefault();
     try {
       const { data } = await axios.post(
-        "http://localhost:4000/api/v1/reservation/send",
+        "http://localhost:4000/api/v1/reservation",
         { firstName, lastName, email, phone, date, time },
         {
           headers: {
             "Content-Type": "application/json",
           },
-          withCredentials: true,
+          // withCredentials: true,
         }
       );
       toast.success(data.message);
